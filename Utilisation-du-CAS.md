@@ -1,0 +1,2 @@
+Afin d'utiliser le CAS, il est nécessaire d'inclure la librairie [apereo/phpCAS](https://github.com/apereo/phpCAS)
+Il faut clôner le repository concerné sur le serveur et inclure le path dans le fichier include/cas.inc.php
